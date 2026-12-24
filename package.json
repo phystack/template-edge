@@ -22,6 +22,9 @@
     "@types/node": "^24.6.0",
     "typescript": "~5.9.3"
   },
+  "resolutions": {
+    "axios": "1.21.0"
+  },
   "scripts": {
     "predev": "node scripts/init-settings.js",
     "dev": "phy simulator run .",
