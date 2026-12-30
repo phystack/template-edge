@@ -1,5 +1,8 @@
 # template-edge
 
+[![CI](https://github.com/phystack/template-edge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/phystack/template-edge/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Starter template for scaffolding new Node.js edge apps on the PhyStack platform.
 
 ## Overview
